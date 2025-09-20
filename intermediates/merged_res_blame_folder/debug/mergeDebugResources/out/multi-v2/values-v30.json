@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.suletitoapp-mergeDebugResources-3:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\ariel\\.gradle\\caches\\8.11.1\\transforms\\48ab942c7fe164e5f753e56173a9c81c\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}
